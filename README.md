@@ -19,5 +19,44 @@ The codes that demonstrate the two types of searching algorithms are,
 + Linear search
 + Binary Search
 
+# Algorithms:
+
+Algorithm: Binary Search using Class
+
+1. Start
+2. Define a class `SearchArr` with:
+    A private function `binarysearch(arr, target)` that performs binary search.
+     A public function `search(arr, target)` that calls `binarysearch`.
+3. Binary Search (`binarysearch`)
+   1. Initialize `low = 0` and `high = arr.size() - 1`.
+   2. Repeat while `low <= high`:
+        Compute `mid = low + (high - low) / 2`.
+        If `arr[mid] == target`, return `mid`.
+        Else if `arr[mid] < target`, set `low = mid + 1`.
+        Else set `high = mid - 1`.
+   3. If element not found, return `-1`.
+4. In `main()`
+   1. Create an object `obj` of class `SearchArr`.
+   2. Initialize an array/vector `arr = {-1, 0, 3, 5, 9, 12}`.
+   3. Set `target = 9`.
+   4. Call `obj.search(arr, target)`.
+   5. Print the result (index of the target if found, otherwise `-1`).
+5. End
+
+Algorithm: Linear Search
+
+1. Start
+2. Declare an integer array `arr[5]`.
+3. Prompt the user to *"Enter Array elements"* and read 5 integers into `arr`.
+4. Display the entered array elements.
+5. Prompt the user to *"Enter the element to be searched"* and read it into variable `key`.
+6. For each index `i` from `0` to `4`:
+     If `arr[i] == key`, then:
+
+       Print *"Element found at index i"*.
+       Exit the program.
+7. If the loop ends without finding the element, print *"Element not found"*.
+8. End
+   
 # Conclusion:
 Through the above two codes the two searching techniques were explored in C++.
